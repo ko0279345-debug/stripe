@@ -1,0 +1,6 @@
+python-telegram-bot
+Faker
+colorama
+Flask
+requests
+bs4
